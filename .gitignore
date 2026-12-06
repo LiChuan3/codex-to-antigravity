@@ -1,0 +1,9 @@
+# built locally from your own Antigravity install by extract_fds.py; not redistributed
+fds.bin
+__pycache__/
+*.pyc
+# migration output and plans contain your conversation titles and paths
+report.json
+regroup_plan*.json
+*.apply.log
+staging*/
