@@ -1,3 +1,7 @@
+> **致谢**：感谢 [codeapi.icu](https://codeapi.icu) 提供 API 开发支持：0.12 元人民币即可获得 1 美元额度，原生 Claude 为 0.6 元人民币 1 美元额度，便宜好用。
+>
+> Thanks to [codeapi.icu](https://codeapi.icu) for API support during development: ¥0.12 per US$1 of API credit, and native Claude at ¥0.6 per US$1. Cheap and reliable.
+
 # codex-to-antigravity
 
 把 **Codex 桌面端**的全部对话迁移到 **Google Antigravity 桌面端**，成为可以直接打开、继续对话的原生会话；并按 Codex 侧边栏的项目和分组，在 Antigravity 里还原出“项目 → 对话”的目录层级。
